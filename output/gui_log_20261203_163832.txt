@@ -1,0 +1,28 @@
+[2026-12-03 16:25:27] Đã nạp oracle_1_safe.csv (5 tiến trình, 3 tài nguyên).
+[2026-12-03 16:25:27] Banker: SAFE | Thời gian: 0.0 ms | Safe Sequence=['P1', 'P3', 'P4', 'P0', 'P2'].
+[2026-12-03 16:25:29] Banker: SAFE | Thời gian: 0.0 ms | Safe Sequence=['P1', 'P3', 'P4', 'P0', 'P2'].
+[2026-12-03 16:27:56] Đã nạp oracle_3_request_denied.csv (5 tiến trình, 3 tài nguyên).
+[2026-12-03 16:28:14] Request P0 [3, 3, 2]: DENIED - Tu choi cap phat cho P0 vi gay mat an toan (UNSAFE).
+[2026-12-03 16:38:28] Đã nạp benchmark_500_processes.csv (500 tiến trình, 5 tài nguyên).
+
+KET QUA CUOI:
+{
+  "type": "RESOURCE_REQUEST",
+  "status": "DENIED",
+  "safety_status": "UNSAFE",
+  "message": "Tu choi cap phat cho P0 vi gay mat an toan (UNSAFE).",
+  "safe_sequence": [],
+  "deadlocked_pids": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "available": [
+    3,
+    3,
+    2
+  ],
+  "history": []
+}

@@ -11,6 +11,7 @@ Môn học: Hệ điều hành - Trường Đại học Giao thông vận tải 
 Giảng viên hướng dẫn: ThS. Mai Ngọc Châu
 
 Link GitHub: https://github.com/sonem2805-creator/OS_2627105_10
+Link Youtube:  https://www.youtube.com/watch?v=scK_iFU8tpQ
 
 ==================================================
 
